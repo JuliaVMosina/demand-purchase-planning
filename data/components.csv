@@ -1,0 +1,11 @@
+item,description,used_in,supplier,unit_cost_eur,lead_time_weeks,moq,order_multiple,on_hand_jan,open_po_qty,open_po_month
+C-PCBA-HD,"Main board PCBA, HD",HD,Supplier A (EMS),7.9,8,5000,1000,24000,20000,1
+C-PCBA-4K,"Main board PCBA, 4K",4K,Supplier A (EMS),9.8,8,5000,1000,30000,30000,1
+C-SOC-HD,"SoC chipset, HD",HD,Supplier D (Chipset),6.5,16,10000,5000,45000,40000,2
+C-SOC-4K,"SoC chipset, 4K",4K,Supplier D (Chipset),9.0,16,10000,5000,60000,60000,2
+C-PSU,Power adapter 12V,Both,Supplier C (Power),2.1,6,10000,2000,50000,40000,1
+C-RCU,Remote control,Both,Supplier I (Remotes),1.4,6,10000,2000,45000,60000,1
+C-ENC-HD,"Plastic enclosure, HD",HD,Supplier F (Plastics),1.1,5,5000,1000,20000,25000,1
+C-ENC-4K,"Plastic enclosure, 4K",4K,Supplier F (Plastics),1.3,5,5000,1000,28000,35000,1
+C-HDMI,HDMI cable 1.5 m,Both,Supplier B (Cables),0.55,5,20000,5000,60000,40000,1
+C-PKG,Retail box + insert,Both,Supplier H (Packaging),0.45,3,10000,2000,40000,40000,1
